@@ -6,8 +6,9 @@ Chromatik is a command-line tool for applying basic image filters with Kokkos.
 
 - Reads PNG and JPG (i.e. both `.jpg` and `.jpeg`) images.
 - Converts color images to grayscale.
-- Applies a 3x3 blur or a sharpening filter.
-- Can combine filters sequentially, in this order: grayscale, blur, then sharpen.
+- Adjusts brightness and contrast, clamping values to the range `-100` to `100`.
+- Applies a negative filter, a 3x3 blur, or a sharpening filter.
+- Can combine filters sequentially, in this order: grayscale, brightness, contrast, blur, sharpen, then negative.
 - Saves images as PNG or JPG. Filters preserve the alpha channel when present.
 
 ## Requirements

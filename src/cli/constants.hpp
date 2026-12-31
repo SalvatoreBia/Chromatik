@@ -18,6 +18,9 @@ enum Command
     CMD_OUTPUT,
     CMD_OVERWRITE,
     CMD_QUIET,
+    CMD_NEGATIVE,
+    CMD_BRIGHTNESS,
+    CMD_CONTRAST,
     COUNT
 };
 
@@ -28,5 +31,8 @@ const std::string C_command_description[COUNT] = {
     "Convert image to grayscale",
     "Output file or directory path (inherits format if omitted)",
     "Overwrite source file; ignores -o/--output",
-    "Don't show diagnostics"
+    "Don't show diagnostics",
+    "Apply negative filter",
+    "Apply brightness factor between -100 and 100 (values outside the range will be clamped)",
+    "Apply contrast factor between -100 and 100 (values outside the range will be clamped)"
 };
